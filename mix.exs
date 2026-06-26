@@ -13,8 +13,8 @@ defmodule BreakGlassEx.MixProject do
       package: package(),
       name: "BreakGlassEx",
       description: description(),
-      source_url: "https://github.com/owensiwale/break_glass_ex",
-      homepage_url: "https://github.com/owensiwale/break_glass_ex",
+      source_url: "https://github.com/owensiwale/breakglass",
+      homepage_url: "https://github.com/owensiwale/breakglass",
       docs: [
         main: "BreakGlass",
         extras: ["README.md"]
@@ -53,7 +53,7 @@ defmodule BreakGlassEx.MixProject do
       description: description(),
       licenses: ["MIT"],
       links: %{
-        "GitHub" => "https://github.com/owensiwale/break_glass_ex"
+        "GitHub" => "https://github.com/owensiwale/breakglass"
       },
       maintainers: ["Owen Siwale"],
       files: ~w[lib/**/* mix.exs README.md LICENSE .formatter.exs]
