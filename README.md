@@ -1,4 +1,4 @@
-# BreakGlassEx
+modlue# BreakGlassEx
 
 A standalone, production-ready Elixir library that provides an in-process emergency access subsystem (**break-glass authentication**) for any Elixir or Phoenix application. When all normal admin accounts are locked out, a pre-configured break-glass credential can be used to regain access through a two-factor authentication flow (password → emailed OTP), with mandatory brute-force rate limiting, IP whitelisting, tamper-resistant audit logging, and out-of-band alerting.
 
@@ -29,7 +29,7 @@ The library is fully self-contained — it ships its own OTP supervision tree an
 ```elixir
 def deps do
   [
-    {:break_glass_ex, "~> 0.1"}
+    {:breakglass, "~> 0.1"}
   ]
 end
 ```
@@ -57,7 +57,7 @@ end
 ### 3. Configure `config/runtime.exs`
 
 ```elixir
-config :break_glass_ex,
+config :breakglass,
   # Required
   email:         System.fetch_env!("BREAK_GLASS_EMAIL"),
   password_hash: System.fetch_env!("BREAK_GLASS_PASSWORD_HASH"),
@@ -164,7 +164,7 @@ end
 
 ## Configuration Reference
 
-All keys live under `config :break_glass_ex`.
+All keys live under `config :breakglass`.
 
 | Key | Type | Required | Default | Description |
 |-----|------|----------|---------|-------------|

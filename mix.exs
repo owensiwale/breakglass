@@ -3,7 +3,7 @@ defmodule BreakGlassEx.MixProject do
 
   def project do
     [
-      app: :break_glass_ex,
+      app: :breakglass,
       version: "0.1.0",
       elixir: "~> 1.15",
       otp_requirement: "~> 26",
@@ -49,7 +49,7 @@ defmodule BreakGlassEx.MixProject do
 
   defp package do
     [
-      name: "break_glass_ex",
+      name: "breakglass",
       description: description(),
       licenses: ["MIT"],
       links: %{
