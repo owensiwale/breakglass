@@ -1,0 +1,25 @@
+# Build artifacts
+/_build/
+/cover/
+/deps/
+/doc/
+/.fetch
+
+# mix.lock is excluded for libraries — consumers resolve deps themselves
+mix.lock
+
+# Generated on crash
+erl_crash.dump
+
+# Static assets
+/priv/static/
+
+# Editor files
+.elixir_ls/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Test coverage
+/cover/
